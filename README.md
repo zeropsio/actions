@@ -29,6 +29,7 @@ jobs:
         with:
           access-token: ${{ secrets.ZEROPS_TOKEN }} # Make sure to set this in your repository secrets
           service-id: EjmDVbL0QMuemLJ2hSO6zw # Replace it with your own Service ID
+          # zcli-version: v1.1.5 # Optional: the zcli version to install, the latest release if omitted
 ```
 
 See a live example in a

@@ -12,6 +12,11 @@ inputs:
   access-token:
     description: 'The access token'
     required: true
+  zcli-version:
+    description:
+      'The zcli version to install, for example v1.1.5. The latest release if
+      empty.'
+    required: false
 
 outputs:
   success-message:
